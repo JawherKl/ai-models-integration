@@ -1,26 +1,26 @@
 export const MODEL_REGISTRY = [
   {
     alias: "chatgpt",
-    name: "GPT-4o Mini",
-    technical: "openai/gpt-4o-mini",
+    name: "OpenAI: GPT-6.2 Sol",
+    technical: "openai/gpt-6.2-sol",
     provider: "OpenAI"
   },
   {
     alias: "claude",
-    name: "Claude 3.5 Sonnet",
-    technical: "anthropic/claude-3.5-sonnet",
+    name: "Claude 4.6 Sonnet",
+    technical: "anthropic/claude-sonnet-4.6",
     provider: "Anthropic"
   },
   {
     alias: "gemini",
-    name: "Gemini Flash 1.5",
-    technical: "google/gemini-flash-1.5",
+    name: "Gemini Flash 3.5",
+    technical: "google/gemini-3.5-flash-lite",
     provider: "Google"
   },
   {
     alias: "deepseek",
     name: "DeepSeek R1",
-    technical: "deepseek/deepseek-chat-v3-0324:free",
+    technical: "deepseek/deepseek-v4.1-flash-1214",
     provider: "DeepSeek"
   },
   {
@@ -32,7 +32,7 @@ export const MODEL_REGISTRY = [
   {
     alias: "mistralai",
     name: "Mistral Small",
-    technical: "mistralai/mistral-small",
+    technical: "mistralai/ministral-3b-2512",
     provider: "Mistral"
   }
 ];

@@ -19,7 +19,7 @@ export const MODEL_REGISTRY = [
   },
   {
     alias: "deepseek",
-    name: "DeepSeek R1",
+    name: "DeepSeek V4.1 Flash 1214",
     technical: "deepseek/deepseek-v4.1-flash-1214",
     provider: "DeepSeek"
   },
@@ -31,7 +31,7 @@ export const MODEL_REGISTRY = [
   },
   {
     alias: "mistralai",
-    name: "Mistral Small",
+    name: "Ministral-3b-2512",
     technical: "mistralai/ministral-3b-2512",
     provider: "Mistral"
   }

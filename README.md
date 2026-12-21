@@ -17,12 +17,12 @@ Welcome to the **AI Models Integration** repository! This project provides seaml
 
 ## 🧠 Integrated AI Models
 
-- **Anthropic Claude 3.5 Sonnet**
-- **Google Gemini Flash 1.5**
-- **DeepSeek R1**
-- **OpenAI GPT-4o Mini**
+- **OpenAI: GPT-6.2 Sol**
+- **Anthropic Claude 4.6 Sonnet**
+- **Google Gemini Flash 3.5**
+- **DeepSeek V4.1 Flash 1214**
 - **Meta LLaMA 3.2 3B Instruct**
-- **Mistral Small**
+- **Ministral-3b-2512**
 
 ## 🛠️ Technologies Used
 
